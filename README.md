@@ -44,12 +44,12 @@
 
 | Project | Description | Tools |
 |---------|-------------|-------|
+| [**Wanderlust – DevSecOps & GitOps Mega Project**](https://github.com/JyothiKumar37/wanderlust-project) | End-to-end 3-tier MERN app deployed on AWS EKS with full DevSecOps CI/CD pipeline and GitOps delivery | Jenkins, Docker, Trivy, SonarQube, OWASP, ArgoCD, EKS, Helm, Prometheus, Grafana, Redis |
 | [**Full Stack ChatApp CI/CD**](https://github.com/JyothiKumar37/Full_Stack_Chatapp_CICD) | End-to-end CI/CD pipeline for a MERN chat application with Jenkins | Jenkins, Docker, SonarQube, Trivy |
 | [**Full Stack ChatApp GitOps**](https://github.com/JyothiKumar37/Full_Stack_Chatapp_GITOPS) | GitOps deployment with ArgoCD and Kubernetes manifests | ArgoCD, Kubernetes, Ingress, ServiceMonitor |
 | [**Task Manager CI/CD**](https://github.com/JyothiKumar37/Task-manager-ci-cd) | Dockerized task manager with automated GitHub Actions pipeline | Docker Compose, GitHub Actions, Python |
 | [**Wisecow on K8s**](https://github.com/JyothiKumar37/wisecow) | Containerized app deployed to Kubernetes with CI/CD and TLS | Docker, K8s, GitHub Actions, Ingress |
 | [**AWS EC2 with Terraform**](https://github.com/JyothiKumar37/ec2-learning-task) | Infrastructure provisioning on AWS using modular Terraform | Terraform, AWS EC2, VPC, Security Groups |
-| [**Docker via Terraform**](https://github.com/JyothiKumar37/Docker-Container-Using-Terraform) | Provisioning Docker containers using Terraform provider | Terraform, Docker |
 
 ---
 
@@ -79,3 +79,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=JyothiKumar37&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 </p>
+
+
+
+
